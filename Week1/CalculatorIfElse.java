@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class CalculatorIfElse {
     public static void main(String[] args) {
         try(Scanner sc = new Scanner(System.in)){
-            System.out.println("Enter the Equation: ");
+            System.out.print("Enter the Equation: ");
             int a = sc.nextInt(), b;
             char op = sc.next().charAt(0); // takes a single character input
             b = sc.nextInt();
