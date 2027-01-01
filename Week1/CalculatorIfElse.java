@@ -1,4 +1,4 @@
-package TDCClasses.Week1;
+package Week1;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
