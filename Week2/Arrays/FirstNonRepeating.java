@@ -21,7 +21,7 @@ public class FirstNonRepeating {
             }
         }
         if(ans == -1) System.out.println("No non repeating element found");
-        else System.out.println("First non repating element is: " + ans);
+        else System.out.println("First non repeating element is: " + ans);
         sc.close();
     }
 }
